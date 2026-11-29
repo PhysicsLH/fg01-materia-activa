@@ -2,7 +2,9 @@
 
 Una simulación introductoria en Python sobre el movimiento de una partícula autopropulsada cuando una fuerza actúa detrás de su centro. Preparé el trabajo como un cuaderno de Google Colab, con las ecuaciones, el código, tres figuras y la discusión de los resultados.
 
-**[Leer el cuaderno completo](FG01_Materia_activa_cuaderno_breve.ipynb)**
+[Leer el cuaderno completo](FG01_Materia_activa.ipynb)
+
+[Abrir y ejecutar en Google Colab](https://colab.research.google.com/github/PhysicsLH/fg01-materia-activa/blob/main/FG01_Materia_activa.ipynb)
 
 ## Resultados
 ![Trayectorias](01_trayectorias.png)
