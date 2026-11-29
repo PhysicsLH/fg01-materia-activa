@@ -4,7 +4,7 @@ Una simulación introductoria en Python sobre el movimiento de una partícula au
 
 [Leer el cuaderno completo](FG01_Materia_activa.ipynb)
 
-[Abrir y ejecutar en Google Colab](https://colab.research.google.com/github/PhysicsLH/fg01-materia-activa/blob/main/FG01_Materia_activa.ipynb)
+[Abrir y ejecutar en Google Colab](https://colab.research.google.com/drive/1V99Vm-7xRRQOXM8a0utATlqnl5JHpX5t#scrollTo=5602270d)
 
 ## Resultados
 ![Trayectorias](01_trayectorias.png)
